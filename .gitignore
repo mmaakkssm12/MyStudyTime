@@ -1,0 +1,18 @@
+# Виртуальное окружение
+venv/
+env/
+.venv/
+
+# Байт-код Python
+__pycache__/
+*.pyc
+
+# Файлы настроек (например, с паролями)
+config.py
+
+# Локальные настройки
+.mystudytime.json
+
+# IDE
+.vscode/
+.idea/
